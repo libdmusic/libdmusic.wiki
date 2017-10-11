@@ -1,0 +1,1 @@
+Segments represent a piece of music that is meant to be played as a unit. They are composed or different tracks, which represent different kinds of data, such as tempo, chords or style information.
