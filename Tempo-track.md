@@ -1,0 +1,1 @@
+A Tempo track specifies one or more tempo changes in the segment reproduction. It is made up of a number of items, each composed of a time at which the tempo changes (expressed in music time), and the tempo value itself.
